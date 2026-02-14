@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Виртуальное окружение
+venv/
+env/
+ENV/
+.venv/
+
+# Файлы с секретами
+.env
+.env.local
+*.key
+
+# Редакторы
+.vscode/
+.idea/
+
+# Docker
+Dockerfile
+*.tar
+
+# Другое
+*.log
